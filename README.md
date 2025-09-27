@@ -332,15 +332,3 @@ npm test
 ## License
 
 This project is licensed under the MIT License.
-
-## Future Enhancements
-
-- [ ] Job posting functionality
-- [ ] Resume upload and parsing
-- [ ] Advanced search and filtering
-- [ ] Email notifications
-- [ ] Admin dashboard
-- [ ] API rate limiting
-- [ ] Unit and integration tests
-- [ ] Docker containerization
-- [ ] CI/CD pipeline
